@@ -1,0 +1,27 @@
+{
+  "version": "0.1",
+  "component": "LegacyRust",
+  "packages": [
+    {
+      "file": "LegacyRust-0.1-macos-arm64.tar.gz",
+      "bytes": 184638032,
+      "sha256": "eb39db4eaeba7bf668e09d9648dd0f92b2f06f8ea205d9f15b185fcfdeaf266f",
+      "configuration": {
+        "rust_root": "Packages/LegacyRust-macos-arm64"
+      }
+    },
+    {
+      "file": "LegacyRust-0.1-macos-x86_64.tar.gz",
+      "bytes": 156473128,
+      "sha256": "b6f122be24a44287e42171aab4c0ee4000927ed525a7b69431f77ea98c606152",
+      "configuration": {
+        "rust_root": "Packages/LegacyRust-macos-x86_64"
+      }
+    },
+    {
+      "file": "LegacyRust-0.1-sources.tar.gz",
+      "bytes": 2581,
+      "sha256": "a12d31393425954ca34549cfac2ae26941969efaf1b3792bb0ff96aee5e0a10e"
+    }
+  ]
+}
